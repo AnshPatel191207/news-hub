@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsHub • Latest Headlines</title>
+
+    <!-- Google Font (optional) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">
+                <span class="brand-badge">LIVE</span>
+                <span class="brand-name">NewsHub</span>
+            </div>
+            <nav class="nav-links">
+                <button class="nav-link nav-link--active" data-category="">Top Stories</button>
+                <button class="nav-link" data-category="business">Business</button>
+                <button class="nav-link" data-category="technology">Tech</button>
+                <button class="nav-link" data-category="sports">Sports</button>
+                <button class="nav-link" data-category="entertainment">Entertainment</button>
+            </nav>
+            <div class="nav-actions">
+                <select id="countrySelect" class="country-select">
+                    <option value="">All</option>
+                    <option value="in" selected>India</option>
+                    <option value="us">USA</option>
+                    <option value="gb">UK</option>
+                </select>
+                <button id="refreshBtn" class="primary-btn">Latest</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="page-header">
+            <h1 class="headline">Latest Headlines</h1>
+            <p class="subheadline">
+                Real-time latest stories. Click on a card to read the full article.
+            </p>
+            <div id="status" class="status"></div>
+        </section>
+
+        <section id="newsGrid" class="news-grid">
+            <!-- Cards will be injected here by script.js -->
+        </section>
+
+        <div class="load-more-wrapper">
+            <button id="loadMoreBtn" class="secondary-btn hidden">
+                Load more stories
+            </button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Powered by <span class="accent">MediaStack API</span> • Demo news UI</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
